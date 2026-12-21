@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_background">#0B0912</color>
+    <color name="card_surface">#191424</color>
+    <color name="purple">#9B6DFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_muted">#AAA3B8</color>
+    <color name="progress_track">#332B40</color>
+</resources>
