@@ -1,0 +1,23 @@
+R_DEF: Internal format may change without notice
+local
+color app_background
+color card_surface
+color progress_track
+color purple
+color text_muted
+color text_primary
+drawable card_background
+id dailyProgress
+id progressLabel
+id taskCoding
+id taskLearning
+id taskPlanning
+id taskReading
+id taskWorkout
+layout activity_main
+string app_name
+style BottomNavActive
+style BottomNavItem
+style TaskCheckBox
+style TaskDivider
+style Theme.NewApp

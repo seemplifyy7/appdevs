@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.newapp-debug-30:/drawable_card_background.xml.flat",
+        "source": "com.example.newapp-main-32:/drawable/card_background.xml"
+    },
+    {
+        "merged": "com.example.newapp-debug-30:/layout_activity_main.xml.flat",
+        "source": "com.example.newapp-main-32:/layout/activity_main.xml"
+    }
+]

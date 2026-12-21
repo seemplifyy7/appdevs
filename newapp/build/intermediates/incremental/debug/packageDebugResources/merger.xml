@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\thapa\OneDrive\Desktop\appdev\appdevs\newapp\src\main\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="C:\Users\thapa\OneDrive\Desktop\appdev\appdevs\newapp\src\main\res"><file name="card_background" path="C:\Users\thapa\OneDrive\Desktop\appdev\appdevs\newapp\src\main\res\drawable\card_background.xml" qualifiers="" type="drawable"/><file name="activity_main" path="C:\Users\thapa\OneDrive\Desktop\appdev\appdevs\newapp\src\main\res\layout\activity_main.xml" qualifiers="" type="layout"/><file path="C:\Users\thapa\OneDrive\Desktop\appdev\appdevs\newapp\src\main\res\values\colors.xml" qualifiers=""><color name="app_background">#0B0912</color><color name="card_surface">#191424</color><color name="purple">#9B6DFF</color><color name="text_primary">#FFFFFF</color><color name="text_muted">#AAA3B8</color><color name="progress_track">#332B40</color></file><file path="C:\Users\thapa\OneDrive\Desktop\appdev\appdevs\newapp\src\main\res\values\strings.xml" qualifiers=""><string name="app_name">NewApp</string></file><file path="C:\Users\thapa\OneDrive\Desktop\appdev\appdevs\newapp\src\main\res\values\styles.xml" qualifiers=""><style name="Theme.NewApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple</item>
+        <item name="colorPrimaryVariant">@color/purple</item>
+        <item name="colorSecondary">@color/purple</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:statusBarColor">@color/app_background</item>
+        <item name="android:navigationBarColor">@color/app_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style><style name="TaskCheckBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">68dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:buttonTint">@color/purple</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+    </style><style name="TaskDivider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">#30283C</item>
+    </style><style name="BottomNavItem">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/text_muted</item>
+        <item name="android:textSize">12sp</item>
+    </style><style name="BottomNavActive" parent="BottomNavItem">
+        <item name="android:textColor">@color/purple</item>
+        <item name="android:textStyle">bold</item>
+    </style></file></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\Users\thapa\OneDrive\Desktop\appdev\appdevs\newapp\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="C:\Users\thapa\OneDrive\Desktop\appdev\appdevs\newapp\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"/><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"/><mergedItems/></merger>
