@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "lauda"
 include(":app")
+include(":newapp")
